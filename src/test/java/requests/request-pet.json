@@ -1,0 +1,69 @@
+{
+  "casos": [
+    {
+    "crear": {
+    "nome": "probandoqwerty",
+    "email": "probandoqwerty@prueba.com",
+    "password": "qwerty",
+    "administrador": "false"
+    },
+    "actualizar": {
+      "nome": "Pablito palotes",
+      "email": "probandoqwerty@prueba.com",
+      "password": "PabloPalo1!",
+      "administrador": "true"
+    },
+    "statusesperadomin": 200,
+    "statusesperadomax": 299
+    },
+    {
+      "crear": {
+        "nome": "probando",
+        "email": "probando@prueba.com",
+        "password": "qwerty",
+        "administrador": "false"
+      },
+      "actualizar": {
+        "nome": "guzman palotes",
+        "email": "guzman@prueba.com",
+        "password": "PabloPalo1!",
+        "administrador": "true"
+      },
+      "statusesperadomin": 200,
+      "statusesperadomax": 299
+    },
+    {
+      "crear": {
+        "nome": "probandoqwerty",
+        "email": "probandoqwerty@prueba.com",
+        "password": "qwerty",
+        "administrador": "false"
+      },
+      "actualizar": {
+        "nome": "Pablito palotes",
+        "email": "pablito@prueba.com",
+        "password": "PabloPalo1!",
+        "administrador": "true"
+      },
+      "statusesperadomin": 400,
+      "statusesperadomax": 499
+    },
+
+    {
+      "crear": {
+        "nome": "uniquisimo",
+        "email": "uniquisimo@prueba.com",
+        "password": "qwerty",
+        "administrador": "false"
+      },
+      "actualizar": {
+        "nome": "Pablito palotes",
+        "email": "probandoqwerty@prueba.com",
+        "password": "PabloPalo1!",
+        "administrador": "true"
+      },
+      "statusesperadomin": 400,
+      "statusesperadomax": 499
+    }
+  ]
+}
